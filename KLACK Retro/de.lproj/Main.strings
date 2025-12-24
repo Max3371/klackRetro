@@ -1,0 +1,30 @@
+
+/* Class = "UILabel"; text = "Das soll mal der Preis sein"; ObjectID = "0sj-Xf-eed"; */
+"0sj-Xf-eed.text" = "Das soll mal der Preis sein";
+
+/* Class = "UILabel"; text = "To customize the buttons yourself or to see the highscores of other players click here"; ObjectID = "GLz-tF-uKU"; */
+"GLz-tF-uKU.text" = "To customize the buttons yourself or to see the highscores of other players click here";
+
+/* Class = "UIButton"; configuration.title = "Buy Highscore enable"; ObjectID = "K9L-5M-Vnz"; */
+"K9L-5M-Vnz.configuration.title" = "Buy Highscore enable";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "K9L-5M-Vnz"; */
+"K9L-5M-Vnz.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "In app purchases"; ObjectID = "ajq-c2-9fr"; */
+"ajq-c2-9fr.configuration.title" = "In app purchases";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "ajq-c2-9fr"; */
+"ajq-c2-9fr.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Back"; ObjectID = "cDp-Rc-0oh"; */
+"cDp-Rc-0oh.configuration.title" = "Back";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "cDp-Rc-0oh"; */
+"cDp-Rc-0oh.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Buy Customize Buttons"; ObjectID = "cIm-Ow-Lyj"; */
+"cIm-Ow-Lyj.configuration.title" = "Buy Customize Buttons";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "cIm-Ow-Lyj"; */
+"cIm-Ow-Lyj.normalTitle" = "Button";
